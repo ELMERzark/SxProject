@@ -1,0 +1,47 @@
+{
+    "project_name": "SProject",
+    "version": "1.0.0",
+    "project_id": "{704E6E5E-3D66-440C-818E-9FEAD94FC776}",
+    "origin": "The primary repo for SProject goes here: i.e. http://www.mydomain.com",
+    "license": "What license SProject uses goes here: i.e. https://opensource.org/licenses/Apache-2.0 Or https://opensource.org/licenses/MIT etc.",
+    "display_name": "SProject",
+    "summary": "A short description of SProject.",
+    "canonical_tags": [
+        "Project"
+    ],
+    "user_tags": [
+        "SProject"
+    ],
+    "icon_path": "preview.png",
+    "engine": "o3de",
+    "external_subdirectories": [
+        "Gem"
+    ],
+    "restricted": "SProject",
+    "gem_names": [
+        "SProject",
+        "Atom",
+        "AudioSystem",
+        "CameraFramework",
+        "DebugDraw",
+        "DiffuseProbeGrid",
+        "EditorPythonBindings",
+        "EMotionFX",
+        "GameState",
+        "ImGui",
+        "LandscapeCanvas",
+        "LyShine",
+        "MiniAudio",
+        "PhysX5",
+        "PrimitiveAssets",
+        "PrefabBuilder",
+        "SaveData",
+        "ScriptCanvasPhysics",
+        "ScriptEvents",
+        "StartingPointInput",
+        "TextureAtlas",
+        "WhiteBox",
+        "RemoteTools"
+    ],
+    "engine_version": "4.2.0"
+}

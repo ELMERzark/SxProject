@@ -1,0 +1,18 @@
+{
+    "Amazon": {
+        "AssetProcessor": {
+            "Settings": {
+                "ScanFolder SProject/Assets": {
+                    "watch": "@GEMROOT:SProject@/Assets",
+                    "recursive": 1,
+                    "order": 101
+                },
+                "ScanFolder SProject/Registry": {
+                    "watch": "@GEMROOT:SProject@/Registry",
+                    "recursive": 1,
+                    "order": 102
+                }
+            }
+        }
+    }
+}
